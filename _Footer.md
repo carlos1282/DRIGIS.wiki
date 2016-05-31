@@ -36,3 +36,55 @@ table#t01 th {
 </head>
 <body>
 
+
+<table id="t01">
+  <tr>
+    <th>PAIS</th>
+    <th>CONTINENTE</th>
+    <th>VALOR</th>
+    <th>AÑO</th>
+  </tr>
+  <tr>
+    <td>ESPAÑA</td>
+    <td>CADIS</td>
+    <td>100%/47%</td>
+    <td>2012/2016<td>
+  </tr>
+  <tr>
+    <td>ESPAÑA</td>
+    <td>ARAGON</td>
+    <td>100%/27%</td>
+    <td>2012/2016<td>
+  </tr>
+  <tr>
+    <td>ESPAÑA</td>
+    <td>CATALUÑA</td>
+    <td>100%/77%</td>
+    <td>2012/2016<td>
+  </tr>
+  <tr>
+    <td>ESPAÑA</td>
+    <td>ALMEIRA</td>
+    <td>100%/70%</td>
+    <td>2012/2016<td>
+  </tr>
+  <tr>
+    <td>ESPAÑA</td>
+    <td>GRANADA</td>
+    <td>100%/54%</td>
+    <td>2012/2016<td>
+  </tr>
+</table>
+
+</html>
+
+
+<html>
+<body>
+
+<p>Mapa de Paiz Español.</p>
+
+<img src="mapa de españa.gif" alt="Computer man" style="width:600px;height:600px;">
+
+</body>
+</html>
